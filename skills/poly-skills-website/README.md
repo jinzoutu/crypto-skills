@@ -20,7 +20,7 @@ npm run build
 This repo deploys through GitHub Actions to:
 
 ```text
-https://vinzeny.github.io/crypto-skills/
+https://jinzoutu.github.io/crypto-skills/
 ```
 
 On GitHub, open `Settings` -> `Pages`, then set `Build and deployment` -> `Source` to `GitHub Actions`.

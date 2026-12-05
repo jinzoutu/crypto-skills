@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 import typography from '@tailwindcss/typography';
 
 export default defineConfig({
-  site: 'https://vinzeny.github.io',
+  site: 'https://jinzoutu.github.io',
   base: '/crypto-skills',
   vite: {
     plugins: [tailwindcss({
